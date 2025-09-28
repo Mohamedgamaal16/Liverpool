@@ -1,0 +1,22 @@
+<div class="container py-4" style="background-color: #d00027;">
+  <div class="row">
+    <div class="col-md-4 mb-4 d-flex" *ngFor="let item of newsItems">
+      <div class="card flex-fill border-0 shadow-none text-white" style="background-color: #d00027;">
+        
+        <img [src]="item.imageUrl" class="card-img-top" [alt]="item.category"
+             style="height: 150px; object-fit: cover; border-bottom: 2px solid white;">
+        
+        <div class="card-body d-flex flex-column" style="border-bottom: 0.5px solid white; padding-bottom: 1rem;">
+          <h5 class="card-title">{{ item.category }}</h5>
+          <p class="card-text text-white" *ngIf="item.description">
+            {{ item.description }}
+          </p>
+          <!-- time at bottom -->
+          <small class="text-white mt-auto" style="font-size: 0.75rem;">
+            {{ item.timeLeft }}
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

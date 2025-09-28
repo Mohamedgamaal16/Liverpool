@@ -1,0 +1,37 @@
+<div class="fixtures-container">
+  <div class="section-header">
+    <h2 class="section-title">FIXTURES</h2>
+    <div class="view-all">VIEW ALL FIXTURES</div>
+  </div>
+  
+  <div class="fixtures-grid">
+    <div class="fixture-card" *ngFor="let fixture of fixtures">
+      <div class="fixture-competition">{{ fixture.competition }}</div>
+      <div class="fixture-date">{{ fixture.date }}</div>
+      <div class="fixture-time">{{ fixture.time }}</div>
+      
+      <div class="fixture-teams">
+        <div class="team home-team">
+          <div class="team-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg" alt="Liverpool FC" class="logo">
+          </div>
+          <div class="team-name">LIVERPOOL</div>
+        </div>
+        
+        <div class="vs">VS</div>
+        
+        <div class="team away-team">
+          <div class="team-name">{{ fixture.opponent | uppercase }}</div>
+          <div class="team-logo">
+            <div class="opponent-logo-placeholder"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="fixture-venue">
+        <span class="venue-icon">📍</span>
+        <span class="venue-name">{{ getVenueDisplay(fixture.venue, fixture.isHome) }}</span>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+/* Liverpool red background */
+.lfc-navbar {
+  background-color: #d00027;
+  padding: 0.5rem 1rem;
+}
+
+/* White text links */
+.lfc-navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+/* Hover effect */
+.lfc-navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Divider between groups */
+.lfc-navbar .divider {
+  border-left: 1px solid rgba(255, 255, 255, 0.4);
+  margin: 0 15px;
+}

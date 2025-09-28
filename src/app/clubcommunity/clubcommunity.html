@@ -1,0 +1,82 @@
+<section class="clubcommunity-container">
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <div class="hero-content">
+      <h1 class="main-title">{{ title() }}</h1>
+      <p class="hero-subtitle">More than a football club - We are a family, a community, and a force for good.</p>
+    </div>
+    <div class="stats-grid">
+      @for (stat of stats(); track stat.label) {
+        <div class="stat-item">
+          <span class="stat-value">{{ stat.value }}</span>
+          <span class="stat-label">{{ stat.label }}</span>
+        </div>
+      }
+    </div>
+  </div>
+
+  <!-- Club Sections -->
+  <div class="section-container">
+    <h2 class="section-title">Club Information</h2>
+    <div class="club-grid">
+      @for (section of clubSections(); track section.title) {
+        <div class="club-card" (click)="onSectionClick(section)">
+          <div class="card-icon">{{ section.icon }}</div>
+          <h3 class="card-title">{{ section.title }}</h3>
+          <p class="card-description">{{ section.description }}</p>
+          <button class="card-button">Learn More</button>
+        </div>
+      }
+    </div>
+  </div>
+
+  <!-- Community Programs -->
+  <div class="section-container community-section">
+    <h2 class="section-title">Community Programs</h2>
+    <p class="section-subtitle">Making a positive impact in our communities through football and beyond.</p>
+    
+    <div class="programs-grid">
+      @for (program of communityPrograms(); track program.name) {
+        <div class="program-card">
+          <div class="program-image">
+            <img [src]="program.image" [alt]="program.name" onerror="this.src='/assets/community/placeholder.jpg'">
+            <div class="image-overlay">
+              <button class="overlay-button" (click)="onLearnMore(program)">Learn More</button>
+            </div>
+          </div>
+          <div class="program-content">
+            <h3 class="program-title">{{ program.name }}</h3>
+            <p class="program-description">{{ program.description }}</p>
+            <div class="program-stats">
+              <span class="participants-count">{{ program.participants }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+
+  <!-- Call to Action -->
+  <div class="cta-section">
+    <div class="cta-content">
+      <h2 class="cta-title">Get Involved</h2>
+      <p class="cta-description">Join our community initiatives and help make a difference in people's lives.</p>
+      <div class="cta-buttons">
+        <button class="cta-button primary">Volunteer</button>
+        <button class="cta-button secondary">Donate</button>
+        <button class="cta-button secondary">Foundation Newsletter</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- You'll Never Walk Alone -->
+  <!-- <div class="ynwa-section">
+    <div class="ynwa-content">
+      <h2 class="ynwa-title">You'll Never Walk Alone</h2>
+      <p class="ynwa-message">
+        Our motto isn't just words - it's a promise. Whether on the pitch or in our communities, 
+        Liverpool FC stands together with our fans and neighbors, creating lasting positive change.
+      </p>
+    </div>
+  </div> -->
+</section>

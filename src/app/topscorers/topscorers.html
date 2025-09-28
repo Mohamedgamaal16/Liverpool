@@ -1,0 +1,44 @@
+<div class="topscorers-container">
+  <div class="section-header">
+    <h2 class="section-title">MEN'S TOP SCORERS & ACADEMY</h2>
+  </div>
+  
+  <div class="content-wrapper">
+    <!-- Top Scorers Section -->
+    <div class="topscorers-section">
+      <h3 class="subsection-title">TOP SCORERS 2024/25</h3>
+      <div class="scorers-grid">
+        <div class="scorer-card" *ngFor="let scorer of topScorers">
+          <div class="scorer-image">
+            <img [src]="scorer.image" [alt]="scorer.name" class="player-img">
+          </div>
+          <div class="scorer-info">
+            <h4 class="scorer-name">{{ scorer.name }}</h4>
+            <p class="scorer-position">{{ scorer.position }}</p>
+            <div class="scorer-goals">
+              <span class="goals-label">GOALS</span>
+              <span class="goals-count">{{ scorer.goals }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Academy News Section -->
+    <div class="academy-section">
+      <h3 class="subsection-title">ACADEMY NEWS</h3>
+      <div class="academy-news-grid">
+        <div class="academy-card" *ngFor="let news of academyNews">
+          <div class="academy-image">
+            <img [src]="news.image" [alt]="news.title" class="news-img">
+          </div>
+          <div class="academy-content">
+            <h4 class="academy-title">{{ news.title }}</h4>
+            <p class="academy-excerpt">{{ news.excerpt }}</p>
+            <div class="academy-date">{{ news.date }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

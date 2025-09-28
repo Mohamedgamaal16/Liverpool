@@ -1,0 +1,29 @@
+/* Background for whole section */
+.cards-section {
+  background-color: #d00027;
+}
+
+/* Card styles */
+.custom-card {
+  background-color: #d00027;
+  color: white;
+  border: none;
+  border-bottom: 2px solid white;
+  width: 18rem;
+  height: 25rem;
+  box-shadow: none !important; /* remove bootstrap shadow */
+}
+
+/* Image */
+.custom-card .card-img-top {
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 2px solid white;
+}
+
+/* Text */
+.custom-card .card-title,
+.custom-card .card-text,
+.custom-card .time-left {
+  color: white !important; /* force white text */
+}
